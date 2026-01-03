@@ -50,6 +50,10 @@ An interactive dashboard is developed to allow users to explore insights dynamic
 ---
 
 ## 📂 Project Structure
+├── analysis.py # Exploratory data analysis and static visualizations
+├── dashboard.py # Interactive Dash application
+├── Sample - Superstore.csv
+├── README.md
 
 
 
